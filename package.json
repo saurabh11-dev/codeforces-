@@ -1,0 +1,13 @@
+{
+  "name": "codeforces",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "codeforces"
+    }
+  },
+  "dependencies": {
+    "puppeteer": "^24.3.1"
+  }
+}
